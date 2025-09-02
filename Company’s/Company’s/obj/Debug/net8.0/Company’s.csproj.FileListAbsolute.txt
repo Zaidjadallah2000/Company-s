@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\bin\Debug\net8.0\Company’s.exe
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\bin\Debug\net8.0\Company’s.deps.json
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\bin\Debug\net8.0\Company’s.runtimeconfig.json
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\bin\Debug\net8.0\Company’s.dll
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\bin\Debug\net8.0\Company’s.pdb
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.AssemblyInfo.cs
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.dll
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\refint\Company’s.dll
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.pdb
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.genruntimeconfig.cache
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\ref\Company’s.dll
+C:\Users\user\Desktop\oop tasks\Company’s\Company’s\obj\Debug\net8.0\Company’s.sourcelink.json
